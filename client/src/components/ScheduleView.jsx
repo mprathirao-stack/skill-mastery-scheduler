@@ -34,15 +34,15 @@ export default function ScheduleView({ schedule, hoursPerDay }) {
 
       <ol className="day-list">
         {days.map((day, i) => (
-          <li key={i} className="day-item">
+          <li key={day.date.toISOString()} className="day-item">
             <div className="day-header">
               <span className="day-index">Day {i + 1}</span>
               <span className="day-date">{DATE_FMT.format(day.date)}</span>
               <span className="day-hours">{day.totalHours}h</span>
             </div>
             <ul className="day-allocations">
-              {day.allocations.map((a, j) => (
-                <li key={j}>
+              {day.allocations.map((a) => (
+                <li key={a.id}>
                   {a.title} <span className="alloc-hours">({a.hours}h)</span>
                 </li>
               ))}
