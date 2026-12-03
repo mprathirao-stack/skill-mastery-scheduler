@@ -1,23 +1,23 @@
 # dependencies
 node_modules/
 
-# vendored SearXNG clone + its Python venv (129MB+, has its own git history)
+# SearXNG download and its Python environment (made by scripts/setup-searxng.sh;
+# a separate open-source project with its own history)
 searxng-instance/
 
-# secrets - never commit real credentials
+# secrets: never commit real values; .env.example files are templates and stay tracked
 .env
-.env.local
-.env.*.local
-server/.env
+.env.*
+!.env.example
 
 # build output
 client/dist/
 dist/
 
 # logs
-npm-debug.log*
 *.log
 
 # OS/editor
 .DS_Store
 .vscode/
+.idea/
