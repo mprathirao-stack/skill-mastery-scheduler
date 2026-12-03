@@ -60,11 +60,6 @@
         "title": "Training | Kubernetes",
         "link": "https://kubernetes.io/training/",
         "snippet": "Build your cloud native career Kubernetes is at the core of the cloud native movement. Training and certifications from the Linux Foundation and our ..."
-      },
-      {
-        "title": "Learn Kubernetes: A Roadmap in 5 Stages - Kevin Welter",
-        "link": "https://kevinwelter.com/en/blog/kubernetes-lernen",
-        "snippet": "Nov 23, 2026 ... Kubernetes learning roadmap in 5 stages: containers, a local cluster, core concepts, a real project, then CKA and the other CNCF exams."
       }
     ]
   }

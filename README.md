@@ -1,6 +1,6 @@
 # Skill Mastery Scheduler
 
-[![check](https://github.com/mprathirao-stack/Skill-trainer/actions/workflows/check.yml/badge.svg)](https://github.com/mprathirao-stack/Skill-trainer/actions/workflows/check.yml)
+[![check](https://github.com/mprathirao-stack/skill-mastery-scheduler/actions/workflows/check.yml/badge.svg)](https://github.com/mprathirao-stack/skill-mastery-scheduler/actions/workflows/check.yml)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 Type a skill, and the app searches the web for current certifications and courses, estimates the
@@ -54,7 +54,7 @@ Each decision is written up in [`docs/decisions.md`](docs/decisions.md).
   total, which at 1.5 hours a day is 190 study days. On a second run, unchecking the
   "best certifications" articles and roundups and turning weekends off left 120 hours over 80
   study days. Live results change from run to run, so these are an example, not a benchmark.
-- **The recorded sample** (Kubernetes) gives 11 resources after removing one duplicate link.
+- **The recorded sample** (Kubernetes) gives 10 resources after removing one duplicate link.
 - **Quality:** 18 unit tests on classification, hour estimates, the search client and the
   scheduler (weekends, fractional hours, excluded items). Lint, format and a production build run
   in CI on every push.
@@ -70,7 +70,7 @@ JavaScript · React 18 · Vite · Express · SearXNG (open source, AGPL-3.0) · 
 Needs [Bun](https://bun.sh) and [Node.js](https://nodejs.org) (Vite runs on it).
 
 ```bash
-git clone https://github.com/mprathirao-stack/Skill-trainer && cd Skill-trainer
+git clone https://github.com/mprathirao-stack/skill-mastery-scheduler && cd skill-mastery-scheduler
 bun install
 bun run demo          # sample mode; open http://localhost:5174
 ```
