@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "node --watch index.js",
-    "start": "node index.js"
+    "dev": "bun --watch index.js",
+    "start": "bun index.js"
   },
   "dependencies": {
     "cors": "^2.8.5",

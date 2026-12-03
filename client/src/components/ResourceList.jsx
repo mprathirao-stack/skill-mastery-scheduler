@@ -36,11 +36,7 @@ export default function ResourceList({ resources, onReorder, onToggle, onHoursCh
             ⠿
           </span>
 
-          <input
-            type="checkbox"
-            checked={r.selected !== false}
-            onChange={() => onToggle(r.id)}
-          />
+          <input type="checkbox" checked={r.selected !== false} onChange={() => onToggle(r.id)} />
 
           <div className="resource-body">
             <a href={r.link} target="_blank" rel="noreferrer" className="resource-title">

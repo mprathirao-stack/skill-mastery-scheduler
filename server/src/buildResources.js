@@ -30,7 +30,7 @@ function estimateHours(title, snippet, type) {
 }
 
 /**
- * Turns raw Google CSE items (from possibly multiple queries) into a deduplicated,
+ * Turns raw search results (from possibly multiple queries) into a deduplicated,
  * classified, hours-estimated list of learning resources.
  */
 export function buildResources(itemGroups) {
