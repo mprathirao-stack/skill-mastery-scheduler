@@ -1,0 +1,18 @@
+# Settings for the local SearXNG instance this app searches through.
+# Starts from SearXNG's defaults and changes only what the app needs.
+use_default_settings: true
+
+search:
+  # The app's backend reads results as JSON; the browser UI still works too.
+  formats:
+    - html
+    - json
+
+server:
+  # Local only. Don't expose this to the internet without the limiter and a review
+  # of SearXNG's own deployment docs.
+  bind_address: "127.0.0.1"
+  port: 8888
+  limiter: false
+  # The real secret comes from the SEARXNG_SECRET environment variable (see scripts/run-searxng.sh).
+  secret_key: "replaced-at-startup"
