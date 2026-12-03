@@ -1,0 +1,71 @@
+{
+  "skill": "Kubernetes",
+  "recordedOn": "2026-12-02",
+  "note": "Real SearXNG results, saved once so the app can run without a search engine. Titles and snippets belong to the linked sites.",
+  "queries": {
+    "certification": [
+      {
+        "title": "Kubernetes Training and Certification",
+        "link": "https://kubernetes.io/training/",
+        "snippet": "Build your cloud native career Kubernetes is at the core of the cloud native movement. Training and certifications from the Linux Foundation and our training partners lets you invest in your career, learn Kubernetes, and make your cloud native projects successful. Take a free course on edX Introduction to Kubernetes Want to learn Kubernetes? Get an in-depth primer on this powerful system for ..."
+      },
+      {
+        "title": "Certified Kubernetes Administrator (CKA) - Linux Foundation",
+        "link": "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/",
+        "snippet": "I liked actively preparing for the exam. Regardless of the exam results, I gained a lot of knowledge understanding Kubernetes. Apr 2026."
+      },
+      {
+        "title": "Kubernetes Certification Path Guide 2026: Complete Roadmap from ...",
+        "link": "https://sailor.sh/blog/kubernetes-certification-path-guide-2026/",
+        "snippet": "Mar 5, 2026 ... Recommended Certification Paths by Role · KCNA (2-3 weeks) → CKAD (4-6 weeks) → Optional: KCSA (3-4 weeks) · KCNA (2-3 weeks) → CKA (6-8 ..."
+      },
+      {
+        "title": "8 Kubernetes Certifications to Boost Your Cloud Career in 2026",
+        "link": "https://www.splunk.com/en_us/blog/learn/kubernetes-certifications.html",
+        "snippet": "Jul 22, 2025 ... The Kubernetes and Cloud Native Associate (KCNA) certification is offered by the Cloud Native Computing Foundation (CNCF). This is a beginner- ..."
+      },
+      {
+        "title": "Certified Kubernetes Administrator (CKA) 2026 Certification Prep",
+        "link": "https://www.codecademy.com/learn/ext-paths/certified-kubernetes-administrator-cka-2026",
+        "snippet": "About this certification path. The Certified Kubernetes Administrator (CKA) exam assesses a candidates competency in Kubernetes administration, including ..."
+      },
+      {
+        "title": "Certified Kubernetes Administrator 2026 - Udemy",
+        "link": "https://www.udemy.com/course/certified-kubernetes-administrator/",
+        "snippet": "Description. This course is specifically designed for the aspirants who intend to give the \"Certified Kubernetes Administrator\" certification and the ..."
+      }
+    ],
+    "course": [
+      {
+        "title": "Kubernetes Learning Roadmap: From Beginner to Expert (2027)",
+        "link": "https://www.coursera.org/resources/kubernetes-learning-roadmap",
+        "snippet": "This roadmap lays out exactly what to learn, in what order, with hands-on checkpoints and certification prep woven in. If you're starting from scratch, begin with containers and a simple Kubernetes deployment tutorial, then progress to production-grade skills like GitOps, security, and cost-aware monitoring."
+      },
+      {
+        "title": "How to Learn Kubernetes as a Beginner in 2026 (Roadmap) - DevOpsCube",
+        "link": "https://devopscube.com/learn-kubernetes-complete-roadmap/",
+        "snippet": "DevOpsCube has 35+ comprehensive Kubernetes hands-on tutorials for beginners to advanced users. You will learn everything from Kubernetes architecture, Cluster ..."
+      },
+      {
+        "title": "GitHub - techiescamp/kubernetes-learning-path: A roadmap to learn ...",
+        "link": "https://github.com/techiescamp/kubernetes-learning-path",
+        "snippet": "Kubernetes Learning Prerequisites (Core IT Fundamentals) Note Note: If you are looking for a structured course to learn Kubernetes and prepare for the CKA exam, check out the Complete Kubernetes and CKA course. Use code DCUBE30 to get a 30% discount. If you want to learn Kubernetes, it is important to start with the basics."
+      },
+      {
+        "title": "Kubernetes Roadmap - Complete Step-by-Step Learning Path",
+        "link": "https://www.youtube.com/watch?v=S8eX0MxfnB4",
+        "snippet": "Aug 9, 2023 ... Comments · Kubernetes Tutorial for Beginners [FULL COURSE in 4 Hours] · The Complete Kubernetes Ecosystem Explained (How It Reshaped Modern IT)."
+      },
+      {
+        "title": "Training | Kubernetes",
+        "link": "https://kubernetes.io/training/",
+        "snippet": "Build your cloud native career Kubernetes is at the core of the cloud native movement. Training and certifications from the Linux Foundation and our ..."
+      },
+      {
+        "title": "Learn Kubernetes: A Roadmap in 5 Stages - Kevin Welter",
+        "link": "https://kevinwelter.com/en/blog/kubernetes-lernen",
+        "snippet": "Nov 23, 2026 ... Kubernetes learning roadmap in 5 stages: containers, a local cluster, core concepts, a real project, then CKA and the other CNCF exams."
+      }
+    ]
+  }
+}

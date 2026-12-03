@@ -15,7 +15,7 @@ export async function webSearch(query, { num = 8 } = {}) {
     res = await fetch(url);
   } catch {
     throw new Error(
-      `Could not reach SearXNG at ${baseUrl}. Make sure it's running (see searxng-instance/README or the project README).`
+      `Could not reach SearXNG at ${baseUrl}. Start it with "bun run search", or run the app in sample mode with "bun run demo".`,
     );
   }
 

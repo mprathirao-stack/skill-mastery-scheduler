@@ -1,8 +1,11 @@
 import "dotenv/config";
-import express from "express";
 import cors from "cors";
-import { webSearch } from "./src/webSearch.js";
+import express from "express";
 import { buildResources } from "./src/buildResources.js";
+import { sampleSearch } from "./src/sampleSearch.js";
+import { webSearch } from "./src/webSearch.js";
+
+const useSample = process.env.SEARCH_MODE === "sample";
 
 const app = express();
 app.use(cors());
@@ -19,26 +22,32 @@ app.post("/api/plan", async (req, res) => {
   }
 
   try {
-    const currentYear = new Date().getFullYear();
-    const [certResults, courseResults] = await Promise.all([
-      webSearch(`${skill} certification ${currentYear}`, { num: 6 }),
-      webSearch(`${skill} learning roadmap course tutorial`, { num: 6 }),
-    ]);
-
-    const resources = buildResources([certResults, courseResults]);
+    const { itemGroups, sample } = useSample ? sampleSearch() : await liveSearch(skill);
+    const resources = buildResources(itemGroups);
 
     if (resources.length === 0) {
       return res.status(404).json({ error: `No results found for "${skill}".` });
     }
 
-    res.json({ skill, resources });
+    res.json({ skill, resources, sample });
   } catch (err) {
     console.error(err);
     res.status(502).json({ error: err.message || "Search failed" });
   }
 });
 
+async function liveSearch(skill) {
+  const currentYear = new Date().getFullYear();
+  const itemGroups = await Promise.all([
+    webSearch(`${skill} certification ${currentYear}`, { num: 6 }),
+    webSearch(`${skill} learning roadmap course tutorial`, { num: 6 }),
+  ]);
+  return { itemGroups, sample: null };
+}
+
 const port = process.env.PORT || 5001;
 app.listen(port, () => {
-  console.log(`Skill scheduler API listening on http://localhost:${port}`);
+  console.log(
+    `Skill scheduler API listening on http://localhost:${port}${useSample ? " (sample mode)" : ""}`,
+  );
 });

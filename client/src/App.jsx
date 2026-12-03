@@ -1,11 +1,15 @@
 import { useMemo, useState } from "react";
 import { fetchPlan } from "./api.js";
-import { buildSchedule } from "./scheduler.js";
 import ResourceList from "./components/ResourceList.jsx";
 import ScheduleView from "./components/ScheduleView.jsx";
+import { buildSchedule } from "./scheduler.js";
 
+// Today's date in the user's own time zone (toISOString() would give the UTC date,
+// which is already tomorrow in the evening in the Americas).
 function todayISO() {
-  return new Date().toISOString().slice(0, 10);
+  const now = new Date();
+  const local = new Date(now.getTime() - now.getTimezoneOffset() * 60_000);
+  return local.toISOString().slice(0, 10);
 }
 
 export default function App() {
@@ -16,6 +20,7 @@ export default function App() {
 
   const [resources, setResources] = useState([]);
   const [loadedSkill, setLoadedSkill] = useState("");
+  const [sample, setSample] = useState(null);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
 
@@ -26,7 +31,7 @@ export default function App() {
         startDate: new Date(`${startDate}T00:00:00`),
         includeWeekends,
       }),
-    [resources, hoursPerDay, startDate, includeWeekends]
+    [resources, hoursPerDay, startDate, includeWeekends],
   );
 
   async function handleSubmit(e) {
@@ -39,6 +44,7 @@ export default function App() {
       const plan = await fetchPlan(skill.trim());
       setResources(plan.resources.map((r) => ({ ...r, selected: true })));
       setLoadedSkill(plan.skill);
+      setSample(plan.sample ?? null);
     } catch (err) {
       setError(err.message);
       setResources([]);
@@ -49,7 +55,7 @@ export default function App() {
 
   function toggleResource(id) {
     setResources((prev) =>
-      prev.map((r) => (r.id === id ? { ...r, selected: r.selected === false } : r))
+      prev.map((r) => (r.id === id ? { ...r, selected: r.selected === false } : r)),
     );
   }
 
@@ -82,6 +88,14 @@ export default function App() {
 
       {error && <p className="error">{error}</p>}
 
+      {sample && resources.length > 0 && (
+        <p className="notice">
+          Sample mode: these are real search results for "{sample.skill}", recorded on{" "}
+          {sample.recordedOn}, whatever skill you type. Start SearXNG for live results (see the
+          README).
+        </p>
+      )}
+
       {resources.length > 0 && (
         <>
           <section className="controls">
@@ -98,11 +112,7 @@ export default function App() {
 
             <label>
               Start date
-              <input
-                type="date"
-                value={startDate}
-                onChange={(e) => setStartDate(e.target.value)}
-              />
+              <input type="date" value={startDate} onChange={(e) => setStartDate(e.target.value)} />
             </label>
 
             <label className="checkbox-label">
