@@ -89,13 +89,16 @@ No `.env` is needed; `server/.env.example` lists the optional overrides.
 
 ## How it works
 
-```
- skill ──▶ server/index.js ──▶ webSearch.js ──▶ SearXNG (local, JSON)
-                │                                  or the recorded sample
-                ▼
-        buildResources.js  ── dedupe, classify, estimate hours ──▶ resource list
-                                                                         │
- browser:  edit list (reorder, uncheck, hours) ──▶ scheduler.js ──▶ day-by-day plan
+```mermaid
+flowchart LR
+    U["A skill, typed in"] --> I["server/index.js"]
+    I --> W["webSearch.js"]
+    W --> X[("SearXNG, local JSON<br/>or the recorded sample")]
+    I --> BR["buildResources.js<br/>dedupe, classify,<br/>estimate hours"]
+    BR --> L["Resource list"]
+    L --> E["Browser: edit the list<br/>reorder, uncheck, hours"]
+    E --> SC["scheduler.js"]
+    SC --> P["Day-by-day plan"]
 ```
 
 - **`server/src/webSearch.js`**: sends one query to SearXNG and keeps each result's title, link
