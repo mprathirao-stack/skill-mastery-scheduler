@@ -29,9 +29,6 @@ scope changes. This app applies that to learning:
 3. **Plan** them into days around the hours per day you can commit, with or without weekends.
 4. **Re-plan instantly** when you reorder, drop an item or correct an estimate.
 
-It speaks to **technical program and product roles** where the work is planning against
-capacity and integrating external data: estimation, scope trade-offs, schedule forecasting, and
-building on open-source infrastructure instead of paid APIs.
 
 ## What I decided
 
@@ -126,7 +123,6 @@ against it so the finish date updates as you study.
 - [`docs/one-pager.md`](docs/one-pager.md): the problem, users, success metrics and scope
 - [`docs/decisions.md`](docs/decisions.md): the decision log
 - [`docs/roadmap.md`](docs/roadmap.md): milestones
-- [`docs/resume-and-linkedin.md`](docs/resume-and-linkedin.md): résumé bullet and LinkedIn blurb
 
 ## License
 
